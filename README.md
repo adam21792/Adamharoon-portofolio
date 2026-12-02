@@ -33,3 +33,7 @@ The portfolio now includes a Selected Digital Projects section linking to:
 - Earlier Personal Portfolio — previous portfolio version
 
 Review each project description and ensure it accurately reflects the current state of the live project before publishing.
+
+
+## Portrait image
+- `adamharoon.jpeg` is used in the homepage hero. Keep it in the same folder as `index.html` when publishing.
